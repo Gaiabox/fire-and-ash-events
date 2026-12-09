@@ -370,6 +370,9 @@ footer li{margin-bottom:.55rem}
 footer a{color:var(--muted);font-size:.95rem;transition:color .25s}
 footer a:hover{color:var(--cream)}
 .footer-bottom{border-top:1px solid var(--line);padding-top:1.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--muted);font-size:.78rem}
+.footer-bottom .footer-meta{display:flex;flex-direction:column;align-items:flex-end;gap:.45rem;text-align:right}
+@media (max-width:700px){.footer-bottom .footer-meta{align-items:flex-start;text-align:left}}
+.footer-bottom .footer-credit{font-size:.68rem;letter-spacing:.04em;opacity:.85}
 .footer-bottom .site-credit{color:inherit;font-size:inherit;white-space:nowrap;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .3s ease,border-color .3s ease}
 .footer-bottom .site-credit:hover,.footer-bottom .site-credit:focus-visible{color:var(--copper);border-color:var(--copper)}
 
